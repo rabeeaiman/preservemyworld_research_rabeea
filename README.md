@@ -32,36 +32,28 @@
 ## Projects
 
 ### Designing for Resilience
-![Resilience](reselience-thumb.jpg)  
-Exploring adaptive strategies in architecture to withstand environmental and social challenges.
+Flood-resilient community in Sindh using vernacular techniques inspired by Yasmeen Lari exploring adaptive strategies in architecture to withstand environmental and social challenges.
 
 ### Bibliothèque
-![Bibliotheque](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/bibliotheque.png)  
-A contemporary library design integrating community, knowledge, and spatial innovation.
+A contemporary library complex integrating community, knowledge, and spatial innovation Library at Shakarparian Cultural Complex inspired by Ricardo Bofill’s philosophy contextualized for Islamabad.
 
-### Reimagining Heritage
-![Reimagining Heritage](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/reimaging.png)  
-Projects focused on preserving and reinterpreting cultural heritage through design.
+### Reimagining Heritage: Healing
+Healing in Nature project at Shah Alla Ditta caves integrating heritage with wellbeing while preserving and reinterpreting cultural heritage through design.
 
-### Civic Architecture
-![Civic Architecture](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/civic.png)  
-Designing civic spaces that foster inclusivity, accessibility, and community engagement.
+### Civic Architecture: People's Town Hall
+Town Hall in Islamabad’s Blue Area bridging public and government through civic space aiming to foster inclusivity, accessibility, and community engagement.
 
-### Zardozi
-![Zardozi](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/zardozi.png)  
-A project inspired by traditional craft, blending cultural motifs with modern architecture.
+### Zardozi: An Interior Design Project  
+Bridal boutique inspired by Mughal miniatures, enhancing shopping experience through spatial storytelling, blending cultural motifs with modern architecture.
 
-### Heritage Documentation
-![Heritage Documentation](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/heritage.png)  
-Detailed studies of historic sites, documenting architectural and cultural significance.
+### Heritage Documentation 
+Detailed studies of Golra Sharif Railway Station, documenting architectural and cultural significance.
 
 ### Archiving the City
-![Archiving the City](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/archiving.png)  
-Urban research project capturing the evolving identity of cities through architectural archives.
+Urban research project capturing the evolving identity of cities through architectural archives resulting in an archival exhibit documenting Rawalpindi’s Sunday book bazaar through lived urban history.
 
 ### Software Skills
-![Software](https://rabeeaiman.github.io/preservemyworld_research_rabeea/images/software.png)  
-Proficiency in AutoCAD, SketchUp, Rhino, Photoshop, and other design tools.
+Digital architectural modeling and visualization using AutoCAD, Rhino, SketchUp, and Photoshop.
 
 ---
 
