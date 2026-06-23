@@ -1,0 +1,318 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Montserrat:wght@400;600;700&display=swap');
+
+/* Full-height baseline */
+html, body {
+  height: 100%;
+  box-sizing: border-box;
+  scroll-behavior: smooth; /* PDF-like scrolling */
+}
+
+/* Base body */
+body {
+  font-family: 'Merriweather', serif;
+  margin: 0;
+  background: url("images/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #2e2e2e;
+}
+
+/* Header */
+header {
+  background-color: rgba(74,74,88,0.9);
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* Intro Sections */
+.intro {
+  text-align: center;
+  margin: 4rem auto;
+  max-width: 800px;
+  background-color: rgba(255,255,255,0.85);
+  padding: 2rem;
+  border-radius: 8px;
+  transition: opacity 0.8s ease, height 0.8s ease;
+}
+
+/* Fade out intro when contents targeted */
+#contents:target ~ .intro {
+  opacity: 0;
+  pointer-events: none;
+  height: 0;
+  overflow: hidden;
+}
+
+/* Contents */
+.contents-title {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  margin: 3rem 0;
+}
+
+.contents-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 2rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Each content item */
+.content-item {
+  flex: 0 0 11%; /* ensures all 8 fit side by side on wide screens */
+  min-width: 110px;
+  background-color: rgba(234,234,234,0.9);
+  padding: 0.5rem;
+  text-align: center;
+  border: 1px solid #b0b0b0;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content-item img {
+  width: 100%;
+  height: auto;
+  border: 2px solid #4a4a58;
+  margin-bottom: 0.3rem;
+}
+
+.content-item h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem; /* smaller so text stays inside */
+  color: #2e2e2e;
+  margin: 0;
+  word-wrap: break-word; /* keeps long titles inside */
+}
+
+.content-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Projects hidden until clicked */
+.project {
+  display: none;
+  padding: 3rem;
+  margin: 2rem;
+  background-color: rgba(255,255,255,0.9);
+  border: 1px solid #b0b0b0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+/* Fade-in effect when project targeted */
+.project:target {
+  display: block;
+  opacity: 1;
+}
+
+/* Project images */
+.project img {
+  max-width: 32%;
+  margin: 1%;
+  border: 2px solid #4a4a58;
+}
+
+/* Back button */
+.back-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.5rem 1rem;
+  background-color: #4a4a58;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #2e2e2e;
+}
+
+/* Footer */
+footer {
+  background-color: #2e2e2e;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* ---------- Centered Cover Hero (non-destructive) ---------- */
+/* Scoped and placed after base rules so it doesn't override other styles */
+
+/* Cover Page Hero — full viewport and true center */
+.cover {
+  height: 100vh;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 0 1.5rem;
+  background: linear-gradient(rgba(10,10,12,0.45), rgba(10,10,12,0.25)), url("images/background.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* Centered content box */
+.cover .hero-inner {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem;
+  border-radius: 10px;
+  backdrop-filter: blur(4px);
+  background-color: rgba(255,255,255,0.04);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title and subtitle sizing (keeps your chosen fonts) */
+.cover h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 3.2rem;
+  margin: 0 0 0.5rem 0;
+  color: #fff;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+
+.cover p {
+  font-family: 'Merriweather', serif;
+  font-weight: 300;
+  font-size: 1.05rem;
+  margin: 0 0 1.2rem 0;
+  color: rgba(255,255,255,0.92);
+}
+
+/* Enter button */
+.enter-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.1rem;
+  background: linear-gradient(135deg, #6b6bf0 0%, #4a4a58 100%);
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(74,74,88,0.28);
+  transform: translateZ(0);
+  transition: transform 220ms cubic-bezier(.2,.9,.3,1), box-shadow 220ms ease;
+  outline: none;
+}
+
+/* Arrow inside button */
+.enter-button .arrow {
+  display: inline-block;
+  transform: translateX(0);
+  transition: transform 220ms ease;
+}
+
+/* Hover and active states */
+.enter-button:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 36px rgba(74,74,88,0.34);
+}
+
+.enter-button:hover .arrow {
+  transform: translateX(6px);
+}
+
+.enter-button:active {
+  transform: translateY(-2px) scale(0.995);
+}
+
+/* Focus visible for keyboard users */
+.enter-button:focus {
+  box-shadow: 0 0 0 4px rgba(106,106,240,0.18), 0 10px 30px rgba(74,74,88,0.28);
+  border-radius: 8px;
+}
+
+/* Gentle pulse to draw attention */
+@keyframes subtlePulse {
+  0% { box-shadow: 0 8px 20px rgba(74,74,88,0.28); transform: translateY(0); }
+  50% { box-shadow: 0 16px 36px rgba(74,74,88,0.20); transform: translateY(-3px); }
+  100% { box-shadow: 0 8px 20px rgba(74,74,88,0.28); transform: translateY(0); }
+}
+
+.enter-button.pulse {
+  animation: subtlePulse 3.6s ease-in-out infinite;
+}
+
+/* Contents row: force single row of 8 tiles */
+.contents-row {
+  display: flex;
+  flex-wrap: nowrap;                 /* prevent wrapping */
+  justify-content: space-between;
+  gap: 12px;                         /* consistent gap between tiles */
+  margin: 0 2rem;
+  align-items: flex-start;
+  overflow-x: auto;                  /* allow horizontal scroll on narrow screens */
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.25rem;           /* small breathing room for scrollbar */
+}
+
+/* Each content item sized so 8 fit in one line (accounts for gaps) */
+.content-item {
+  flex: 0 0 calc((100% - (7 * 12px)) / 8); /* 8 items, 7 gaps of 12px */
+  max-width: calc((100% - (7 * 12px)) / 8);
+  min-width: 100px;                   /* prevents items from collapsing too small */
+  background-color: rgba(234,234,234,0.9);
+  padding: 0.5rem;
+  text-align: center;
+  border: 1px solid #b0b0b0;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Ensure images fill the tile without stretching layout */
+.content-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 2px solid #4a4a58;
+  margin-bottom: 0.3rem;
+}
+
+/* Small-screen fallback: keep single row but allow scrolling */
+@media (max-width: 720px) {
+  .contents-row {
+    gap: 10px;
+    margin: 0 1rem;
+  }
+  .content-item {
+    flex: 0 0 38%; /* show ~2 per viewport width while allowing horizontal scroll */
+    max-width: 38%;
+    min-width: 160px;
+  }
+}
+
+@media (max-width: 720px) {
+  .cover h1 { font-size: 2.2rem; }
+  .cover p { font-size: 0.98rem; }
+  .enter-button { padding: 0.6rem 0.9rem; font-size: 0.95rem; }
+  .contents-row { display: grid; grid-template-columns: repeat }
