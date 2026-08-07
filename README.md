@@ -3,8 +3,8 @@
 
 ---
 ## Introduction
-> This website contains my current architectural portfolio. Clicking on any image on the content page will take the user to said project details. Contact details are present in the footer.
-> Html and Css source files are present in the repository.
+> This is my new portfolio website. You can access the complete process I went through here : https://docs.google.com/document/d/1ukHVR2y57iBcAHUeIqxPorKyxD5PuDKlPwYsqItBhYw/edit?usp=sharing
+> 
 
 ---
 
